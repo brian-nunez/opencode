@@ -1,0 +1,64 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama-proxmox-gpu/gemma4:e2b",
+  "permission": {
+    "gemma_function_planner": "allow",
+    "gemma_translate": "allow"
+  },
+  "provider": {
+    "ollama": {
+      "models": {
+        "gemma4": {
+          "_launch": true,
+          "name": "gemma4"
+        },
+        "gemma4:e2b": {
+          "_launch": true,
+          "name": "gemma4:e2b"
+        },
+        "deepseek-coder:1.3b": {
+          "_launch": true,
+          "name": "deepseek-coder:1.3b"
+        },
+        "deepseek-coder:6.7b": {
+          "_launch": true,
+          "name": "deepseek-coder:6.7b"
+        },
+        "functiongemma:270m": {
+          "_launch": true,
+          "name": "functiongemma:270m"
+        }
+      },
+      "name": "Ollama",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:11434/v1"
+      }
+    },
+    "ollama-proxmox-gpu": {
+      "models": {
+        "gemma4:e2b": {
+          "_launch": true,
+          "name": "gemma4:e2b"
+        },
+        "functiongemma:270m": {
+          "_launch": true,
+          "name": "functiongemma:270m"
+        },
+        "qwen3.5:9b": {
+          "_launch": true,
+          "name": "qwen3.5:9b"
+        },
+        "gpt-oss:20b": {
+          "_launch": true,
+          "name": "gpt-oss:20b"
+        },
+      },
+      "name": "Ollama Proxmox GPU",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://10.0.0.119:11434/v1"
+      }
+    }
+  }
+}
